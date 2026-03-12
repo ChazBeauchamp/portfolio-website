@@ -1,0 +1,39 @@
+.footer {
+  border-top: 1px solid var(--color-border);
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.credit {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.credit span {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.socials {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.socials a {
+  color: var(--color-text-muted);
+  transition: color 0.2s, transform 0.2s;
+}
+
+.socials a:hover {
+  color: var(--color-primary);
+  transform: translateY(-2px);
+}

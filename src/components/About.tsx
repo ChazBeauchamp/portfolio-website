@@ -10,39 +10,40 @@ export default function About() {
         <div className={styles.grid}>
           <div className={styles.photo}>
             <div className={styles.placeholder}>
-              <span>AC</span>
+              <span>CB</span>
             </div>
           </div>
 
           <div className={styles.text}>
             <p>
-              I'm a software developer with a passion for creating clean,
-              efficient, and user-friendly applications. With experience across
-              the full stack, I enjoy turning complex problems into simple,
-              elegant solutions.
+              I'm a Lead Forward Deployed Engineer at Ranger, where I drive
+              technical project management and collaborate across operations,
+              product, and engineering to enhance internal and external tooling.
             </p>
             <p>
-              When I'm not writing code, you can find me exploring new
-              technologies, contributing to open-source projects, or hiking
-              in the mountains.
+              Before Ranger, I served as a College Advisor with Duke College
+              Advising Corps, where I was awarded Staff Member of the Year.
+              I hold a Master's in Computer Science from Tufts University and
+              a Bachelor's in Neuroscience from Duke University.
             </p>
             <p>
-              I'm currently working on building tools that help developers
-              ship better software, faster.
+              I'm passionate about building tools that help teams ship better
+              software, faster — and bringing a human-centric approach to
+              every solution I build.
             </p>
 
             <div className={styles.stats}>
               <div className={styles.stat}>
-                <span className={styles.statNum}>3+</span>
+                <span className={styles.statNum}>4+</span>
                 <span className={styles.statLabel}>Years Experience</span>
               </div>
               <div className={styles.stat}>
-                <span className={styles.statNum}>15+</span>
-                <span className={styles.statLabel}>Projects Completed</span>
+                <span className={styles.statNum}>MS</span>
+                <span className={styles.statLabel}>Computer Science, Tufts</span>
               </div>
               <div className={styles.stat}>
-                <span className={styles.statNum}>5+</span>
-                <span className={styles.statLabel}>Happy Clients</span>
+                <span className={styles.statNum}>BS</span>
+                <span className={styles.statLabel}>Neuroscience, Duke</span>
               </div>
             </div>
           </div>

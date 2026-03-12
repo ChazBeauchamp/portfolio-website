@@ -2,34 +2,34 @@ import styles from './Projects.module.css';
 
 const projects = [
   {
-    title: 'E-Commerce Platform',
+    title: 'Ranger Feature Review',
     description:
-      'A full-stack e-commerce application with cart management, payment processing, and order tracking. Built with modern best practices.',
-    tech: ['React', 'Node.js', 'PostgreSQL', 'Stripe'],
+      'AI-powered testing platform that enables coding agents to verify UI features in a real browser. Led forward deployed engineering efforts and drove over a third of company ARR.',
+    tech: ['TypeScript', 'Playwright', 'AI/ML', 'Browser Automation'],
     github: '#',
     live: '#',
   },
   {
-    title: 'Task Management App',
+    title: 'Test History Dashboard',
     description:
-      'A real-time collaborative task manager with drag-and-drop boards, assignments, and deadline tracking for distributed teams.',
-    tech: ['TypeScript', 'Next.js', 'Prisma', 'WebSockets'],
+      'Built internal and customer-facing tooling enabling users to view historical results of a given test, improving visibility and debugging workflows.',
+    tech: ['React', 'TypeScript', 'Node.js', 'REST APIs'],
     github: '#',
     live: '#',
   },
   {
-    title: 'Weather Dashboard',
+    title: 'Code Generation Agent',
     description:
-      'An interactive weather dashboard with 7-day forecasts, location search, and beautiful data visualizations using chart libraries.',
-    tech: ['React', 'D3.js', 'OpenWeather API', 'CSS Modules'],
+      'Updated Ranger\'s internal code generation agent to follow best practices collected from feedback across the operations team, improving output quality.',
+    tech: ['AI Agents', 'TypeScript', 'Prompt Engineering'],
     github: '#',
     live: '#',
   },
   {
-    title: 'Dev Blog Platform',
+    title: 'Student Services Website',
     description:
-      'A markdown-powered blogging platform with syntax highlighting, RSS feeds, and SEO optimization for developer content.',
-    tech: ['Astro', 'MDX', 'Tailwind', 'Vercel'],
+      'Developed a website for the Student Services team at City of Medicine Academy during tenure as College Advisor with Duke College Advising Corps.',
+    tech: ['HTML', 'CSS', 'JavaScript'],
     github: '#',
     live: '#',
   },

@@ -3,19 +3,19 @@ import styles from './Skills.module.css';
 const skillGroups = [
   {
     category: 'Frontend',
-    skills: ['React', 'TypeScript', 'Next.js', 'HTML/CSS', 'Tailwind CSS'],
+    skills: ['React', 'TypeScript', 'Next.js', 'HTML/CSS', 'JavaScript'],
   },
   {
-    category: 'Backend',
-    skills: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB', 'REST APIs'],
+    category: 'Backend & Data',
+    skills: ['Node.js', 'REST APIs', 'PostgreSQL'],
   },
   {
     category: 'Tools & DevOps',
-    skills: ['Git', 'Docker', 'CI/CD', 'AWS', 'Linux'],
+    skills: ['Git', 'Playwright', 'CI/CD', 'Browser Automation'],
   },
   {
-    category: 'Other',
-    skills: ['Agile/Scrum', 'Testing', 'Figma', 'Technical Writing'],
+    category: 'Domain',
+    skills: ['Solution Architecture', 'Product Development', 'Onboarding', 'AI Agents'],
   },
 ];
 

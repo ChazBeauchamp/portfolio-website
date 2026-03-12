@@ -7,7 +7,7 @@ const skillGroups = [
   },
   {
     category: 'Backend & Data',
-    skills: ['Node.js', 'REST APIs', 'PostgreSQL', 'Prisma'],
+    skills: ['Node.js', 'REST APIs', 'PostgreSQL'],
   },
   {
     category: 'Tools & DevOps',
